@@ -13,7 +13,7 @@
     },
     "appConfig": {
         "endpoint": "https://diberryopenai.openai.azure.com",
-        "apiKey": "a73a66477fdd4b18aab019c7c74cf110",
+        "apiKey": "YOUR_AZURE_OPENAI_API_KEY",
         "deployment": "test-js",
         "apiVersion": "2023-03-15-preview"
     },

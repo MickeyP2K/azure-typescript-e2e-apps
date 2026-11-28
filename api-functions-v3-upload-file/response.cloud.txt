@@ -41,6 +41,6 @@ Note: Unnecessary use of -X or --request, POST is already inferred.
 < Transfer-Encoding: chunked
 < 
 {
-  "json": "{\"fileName\":\"test-file.txt\",\"storageAccountName\":\"blob-storage-upload-function-app-jsmith\",\"containerName\":\"jsmith\",\"url\":\"https://blob-storage-upload-function-app-jsmith.blob.core.windows.net/jsmith/test-file.txt?sv=2021-08-06&spr=https&st=2022-07-25T20%3A32%3A58Z&se=2022-07-25T21%3A32%3A58Z&sr=b&sp=r&sig=SuA5pXH8K9bBdtQg9Jk5MuzGKXk995JE2JG3MKEHMvI%3D\"}"
+  "json": "{\"fileName\":\"test-file.txt\",\"storageAccountName\":\"blob-storage-upload-function-app-jsmith\",\"containerName\":\"jsmith\",\"url\":\"https://blob-storage-upload-function-app-jsmith.blob.core.windows.net/jsmith/test-file.txt?sv=2021-08-06&spr=https&st=2022-07-25T20%3A32%3A58Z&se=2022-07-25T21%3A32%3A58Z&sr=b&sp=r&sig=REDACTED\"}"
 * Connection #0 to host blob-storage-upload-function-app-jsmith.azurewebsites.net left intact
 }
